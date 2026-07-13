@@ -52,3 +52,17 @@ Puter AI compares resume text with job description
 AI returns structured JSON feedback
         ↓
 React displays ATS score, metrics, keywords, insights, and suggestions
+
+
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/jason-zeng-sys/resume-analyzer-capstone.git
+
+cd resume-analyzer-capstone
+npm install
+npm run dev
+
