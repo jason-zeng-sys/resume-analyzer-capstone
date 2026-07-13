@@ -1,16 +1,54 @@
-# React + Vite
+# AI Resume Analyzer and Job Matching Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An AI-powered resume analysis web application built with React, Tailwind CSS, and Puter.js. The app allows users to upload a resume PDF, paste a job description, and receive AI-generated feedback including ATS score, keyword analysis, performance metrics, resume insights, and improvement suggestions.
 
-Currently, two official plugins are available:
+## Project Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+This project was created as a capstone project to help job seekers evaluate how well their resume matches a specific job description. The application extracts text from an uploaded resume, compares it with the job description, and uses AI to generate structured feedback that helps users improve their resume before applying.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Upload a resume PDF
+- Extract resume text directly in the browser
+- Paste a job description for comparison
+- Generate an ATS match score
+- Show matched and missing keywords
+- Display performance metrics:
+  - Formatting
+  - Content quality
+  - ATS compatibility
+  - Keyword usage
+  - Quantified results
+- Provide resume insights:
+  - Action items
+  - Pro tips
+  - Suggestions
+- Download the AI feedback report as a text file
+- Frontend-only implementation with no custom backend required
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- Vite
+- Tailwind CSS
+- JavaScript
+- Puter.js
+- react-pdftotext
+- GitHub Desktop
+
+## How It Works
+
+The application follows this workflow:
+
+```text
+User uploads resume PDF
+        ↓
+React extracts resume text using react-pdftotext
+        ↓
+User pastes job description
+        ↓
+Puter AI compares resume text with job description
+        ↓
+AI returns structured JSON feedback
+        ↓
+React displays ATS score, metrics, keywords, insights, and suggestions
